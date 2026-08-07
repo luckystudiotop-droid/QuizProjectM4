@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Geist+Pixel&family=Press+Start+2P&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Geist+Pixel&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="app-container">
+        <div id="start-screen" class="screen">
+            <h1>Geography quiz</h1>
+            <div id='topic_selection'>
+                <button id='topic-btn' data-topic='country'>Країни</button>
+                <button id='topic-btn' data-topic='city'>Міста</button>
+                <button id='topic-btn' data-topic='geography'>Географія</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class='header'>
+                <span id="timer">Час: 15</span>
+                <span id="score-display">Бали: 
+                0</span>
+            </div>
+            <!-- Завдання 1 - Верстка #quiz-screen -->
+            <h2 id="question-text">Запитання 1</h2>
+            <div id="answers-container">
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>Квіз завершено!</h2>
+            <p id="result-text"></p>
+            <button id="restart-btn">Спробувати ще</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+ </body>
+</html>

@@ -1,0 +1,143 @@
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+    font-family: "Press Start 2P", sans-serif;
+    background-color: #9966CC;
+    color: #493ac5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url('images.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Завдання 6 - Базові CSS-стилі */
+#answers-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.answer-btn {
+    font-family: "Press Start 2P", sans-serif;
+    border-radius: 10px;
+    color: black;
+    transition: .2s linear;
+    background: white;
+    width: 48%;
+    height: 30px;
+}
+
+.answer-btn:hover {
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #3C82F8;
+}
+
+.hide{
+    display:none !important;
+}
+
+.correct{
+    background-color: green;
+    border-radius: 3px solid pink;
+    color: white;
+}
+
+.wrong{
+    background-color: red;
+}
+
+#topic_selection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#topic-btn{
+    
+    font-family: "Press Start 2P", sans-serif;
+    border-radius: 15px;
+    transition: .2s linear;
+    width: 400px;
+    height: 30px;
+    color: white;
+    background-color: #493ac5;
+    transform: scale(1.10);
+    
+    
+}
+
+#start-btn:hover {
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #3C82F8;
+}
+
+#timer{
+    color: red;
+}
+
+#restart-btn {
+    font-family: "Press Start 2P", sans-serif;
+    border-radius: 50px;
+    background-color: #7BA05B;
+    color: white;
+    transition: .2s linear;
+    width: 400px;
+    height: 60px;
+    transform: scale(1.10);
+}
+
+#restart-btn:hover {
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #3C82F8;
+    
+}
+
+#quiz-screen{
+    background-color: rgba(162, 242, 228, 0.7);
+    padding: 50px;
+    width: 800px;
+    border-radius: 50px;
+    border: 7px solid #81caf7;
+    
+}
+
+#result-screen{
+    display: flex;
+    width: 800px;
+    height: 300px;
+    background-color: rgba(162, 242, 228, 0.7);
+    border-radius: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+    border: 7px solid #81caf7;
+}
+
+#start-screen{
+    display: flex;
+    background-color: rgba(162, 242, 228, 0.7);
+    width: 500px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 50px;
+    border: 7px solid #81caf7;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
